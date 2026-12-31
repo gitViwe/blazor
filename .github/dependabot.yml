@@ -12,3 +12,13 @@ updates:
       gitviwe-shared:              # one pull request for the whole Distro package family
         patterns:
           - "gitViwe.Shared*"
+
+  - package-ecosystem: "npm"
+    directory: "/npm"               # package.json and lockfile
+    schedule:
+      interval: "weekly"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
