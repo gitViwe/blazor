@@ -9,7 +9,7 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "ts-loader": "^9.*",
+    "ts-loader": "^10.*",
     "typescript": "^5.*",
     "webpack": "^5.*",
     "webpack-cli": "^6.*"
